@@ -1,8 +1,0 @@
-﻿id;data_hora;usuario_email;usuario_nome;acao;tabela;registro_id;detalhes
-AUD_MXO0GKQQ_EZOF;2026-12-15T01:16:28.802Z;admin@podogestor.com.br;Dra. Helena Vasconcelos;GRAVACAO_CSV;./data/estoque.csv;-;Tabela ./data/estoque.csv atualizada (11 registros).
-AUD_MXO0EPAB_4TP0;2026-12-15T01:15:01.379Z;admin@podogestor.com.br;Dra. Helena Vasconcelos;LOGIN_SUCESSO;./data/usuarios.csv;USR_01;Login autenticado de Dra. Helena Vasconcelos (ADMIN)
-AUD_MXO07RFK_2F8B;2026-12-15T01:09:37.568Z;anonimo@login;Tela de Login;LOGOUT;./data/usuarios.csv;USR_01;Sessão encerrada por Dra. Helena Vasconcelos
-AUD_MXO04VIE_FOO7;2026-12-15T01:07:22.886Z;admin@podogestor.com.br;Dra. Helena Vasconcelos;LOGIN_SUCESSO;./data/usuarios.csv;USR_01;Login autenticado de Dra. Helena Vasconcelos (ADMIN)
-AUD_MXNPNY4H_NJC9;2026-12-14T20:14:16.961Z;anonimo@login;Tela de Login;LOGOUT;./data/usuarios.csv;USR_01;Sessão encerrada por Dra. Helena Vasconcelos
-AUD_MXNPMVB4_1BKJ;2026-12-14T20:13:26.656Z;admin@podogestor.com.br;Dra. Helena Vasconcelos;GRAVACAO_CSV;./data/estoque.csv;-;Tabela ./data/estoque.csv atualizada (11 registros).
-AUD_MXNPMKKR_RJDY;2026-12-14T20:13:12.747Z;admin@podogestor.com.br;Dra. Helena Vasconcelos;LOGIN_SUCESSO;./data/usuarios.csv;USR_01;Login autenticado de Dra. Helena Vasconcelos (ADMIN)

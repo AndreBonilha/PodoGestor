@@ -1,4 +1,0 @@
-﻿id;tipo;categoria;descricao;paciente_id;agendamento_id;data_vencimento;data_pagamento;forma_pagamento;valor;status;criado_em
-FIN_01;RECEITA;Atendimento Podológico;Podoprofilaxia Completa - Cláudia Regina Oliveira;PAC_03;AGD_03;2026-12-13;2026-12-13;PIX;140.00;PAGO;2026-12-14T19:29:43.812Z
-FIN_02;RECEITA;Atendimento Podológico;Avaliação Pé Diabético - Antônio Carlos Ferreira;PAC_01;AGD_01;2026-12-14;;CARTAO_CREDITO;190.00;PENDENTE;2026-12-14T19:29:43.812Z
-FIN_03;DESPESA;Insumos e Esterilização;Reposição de Lâminas Bisturi e Embalagens Grau Cirúrgico;;;2026-12-14;2026-12-14;TRANSFERENCIA;265.00;PAGO;2026-12-14T19:29:43.812Z
