@@ -1,0 +1,7 @@
+﻿id;nome;categoria;duracao_min;intervalo_min;valor;ativo
+SRV_01;Podoprofilaxia Completa (Preventiva);Preventiva;45;15;140.00;true
+SRV_02;Tratamento de Onicocriptose (Unha Encravada);Corretiva;60;15;220.00;true
+SRV_03;Avaliação e Cuidados do Pé Diabético;Especializada;60;15;190.00;true
+SRV_04;Aplicação de Órtese Ungueal (FMM / Fibra);Ortopedia Ungueal;45;15;180.00;true
+SRV_05;Laserterapia para Onicomicose (Sessão);Terapia Fotodinâmica;30;10;120.00;true
+SRV_06;Desbaste de Hiperqueratose e Calosidades;Corretiva;45;15;135.00;true

@@ -1,0 +1,5 @@
+﻿id;nome;email;senha_hash;perfil;registro_profissional;especialidade;sala_padrao;cor_agenda;ativo;criado_em
+USR_01;Dra. Helena Vasconcelos;admin@podogestor.com.br;ce961e4a5b5cc2415d1a539b0294078d6f5db92b57662eae6b3a5acf07de65e8;ADMIN;CRPod 12.480-SP;Podologia Clínica & Pé Diabético;Consultório 01;#0F4C5C;true;2026-12-14T19:29:22.771Z
+USR_02;Dr. Lucas Mendes;podologo@podogestor.com.br;5190fd2af5889e1d8346656943d300d24bca4c0ef6dfbd62c9d3fb2e95ae22f2;PODOLOGIST;CRPod 15.902-SP;Onicocriptose & Órteses Ungueais;Consultório 02;#2A9D8F;true;2026-12-14T19:29:22.771Z
+USR_03;Mariana Costa;recepcao@podogestor.com.br;a578e4a353385ed0df87e2c45c5ed937dd343f3a987f195a818519107da9b931;RECEPTIONIST;;Atendimento & Agendamento;Recepção;#3B82F6;true;2026-12-14T19:29:22.771Z
+USR_04;Carlos Almeida;gestor@podogestor.com.br;c34a619395b9a9151ef1d0e7f62f2bc3cb68ea4d53733fd38a415eceac7ef69d;MANAGER;;Gestão Financeira & Operações;Administração;#6366F1;true;2026-12-14T19:29:22.771Z

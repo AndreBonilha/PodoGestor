@@ -1,0 +1,5 @@
+﻿id;tipo;paciente_id;profissional_id;servico_id;unidade;sala;data;hora_inicio;hora_fim;status;valor;motivo_cancelamento;observacoes;criado_em
+AGD_01;CONSULTA;PAC_01;USR_01;SRV_03;Unidade Matriz - Jardins;Consultório 01;2026-12-14;09:00;10:00;CONFIRMADA;190.00;;Retorno trimestral pé diabético.;2026-12-14T19:29:31.907Z
+AGD_02;CONSULTA;PAC_02;USR_02;SRV_02;Unidade Matriz - Jardins;Consultório 02;2026-12-14;10:30;11:30;AGENDADA;220.00;;Dor aguda no hálux direito pós-prova de 10km.;2026-12-14T19:29:31.907Z
+AGD_03;CONSULTA;PAC_03;USR_01;SRV_01;Unidade Matriz - Jardins;Consultório 01;2026-12-13;14:00;14:45;CONCLUIDA;140.00;;Atendimento realizado sem intercorrências.;2026-12-14T19:29:31.907Z
+AGD_04;CONSULTA;PAC_02;USR_02;SRV_04;Unidade Matriz - Jardins;Consultório 02;2026-12-15;15:00;15:45;AGENDADA;180.00;;Colocação de órtese molecular.;2026-12-14T19:29:31.907Z
